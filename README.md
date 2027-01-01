@@ -1,20 +1,19 @@
-# MySpends & Expenses — Family Expense Manager (Android)
+# MySpends — Family Expense Manager (Android)
 
-Two side-by-side signed Android APKs (`Android 8.0+`, `3.1 MB` each) sharing the **exact same live family wallet** (₹50,000 monthly cycle from the **2nd to the 1st**, offline-first auto sync, zero emails or passwords).
+Clean, offline-first family expense manager (`Android 8.0+`, `3.1 MB`) sharing a live **₹50,000** monthly wallet (**2nd to 1st** cycle) across everyone's phones with zero emails or passwords.
 
-## Direct APK Downloads
+## Latest Download — v2.2.0
 
-- **[Download Expenses.apk](https://github.com/alibahi0001/MySpends/raw/main/releases/Expenses.apk)** (`com.expenses.home` · **Expenses** · `v2.1.0`) — Material You Dynamic Color (matches your wallpaper on Android 12+), cute **Home + Rupee Heart** icon, and a clean 3-part Add Expense sheet.
-- **[Download MySpends-Custom.apk](https://github.com/alibahi0001/MySpends/raw/main/releases/MySpends-Custom.apk)** (`com.myspends.app` · **MySpends** · `v2.0.0`) — Soft mint & deep emerald design with a centered GPay-style `₹ 0` Add Expense sheet.
+- **[Download MySpends-v2.2.0.apk](https://github.com/alibahi0001/MySpends/raw/main/releases/MySpends-v2.2.0.apk)** (`com.myspends.app` · installs right over your existing MySpends app!)
 
-## Quick Start
+### What's New in v2.2.0
+- **Floating Bottom Dock + Centered `+` Button** — ergonomic thumb reach and zero overlap over cards or text.
+- **Interactive Cycle Calendar Tab** — full **2nd → 1st** monthly grid showing daily spend totals, highlight tint on spending days, and 1-tap `+ Add` for any date.
+- **Cohesive Emerald & Mint Theme** — soft mint active nav pills (no more peach mismatch), layered glowing emerald hero balance card with daily spend guide, rounded squircle category tiles, and tactile upgraded buttons.
+- **Compact Empty State** — clean card with direct `+ Add` button, zero clipping.
 
-1. Download and install either APK (or **both** side-by-side!) — allow *"Install unknown apps"* if Android asks.
-2. Enter your **nickname** (e.g., *Amma*, *Dad*, *Ravi*).
-3. Tap **Create New Family Wallet** to get an 8-character code (like `ABCD-2345`), and share it with your family.
-4. Everyone else enters their nickname + the same code once. Everything works offline and syncs automatically!
+*(Material You `Expenses` APK is shelved for now so focus stays on polishing **MySpends**.)*
 
-## Checksums (SHA-256)
+## Checksum (SHA-256)
 
-- `Expenses.apk`: `6fe2020e3096cfe5ab8638b277a2b6b895579bb2d298eee236572aff9063a01a`
-- `MySpends-Custom.apk`: `8aecdee74875e79e83ed8a418982a1340dd0edeba1a5753d4c3640019c858c25`
+- `MySpends-v2.2.0.apk`: `a761b2aaad1db505722eaa378f75225a8c3af178591e96836e3d7bb48b0a5562`
